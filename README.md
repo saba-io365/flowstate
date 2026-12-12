@@ -8,6 +8,6 @@ Serve this directory with a local static server, such as `python3 -m http.server
 
 The waitlist form validates email addresses in the browser only and does not store submissions.
 
-## Live Site
+## Desktop builds
 
-[Flowstate](https://saba-io.github.io/flowstate/).
+Run `npm ci` on a supported desktop platform, then `npm start` to launch Electron. Run `npm run build:linux` on Linux or `npm run build:windows` on Windows to package the app locally.
